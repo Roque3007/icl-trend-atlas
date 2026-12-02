@@ -25,3 +25,9 @@
 - **Chart pointer or keyboard focus:** shows the exact point value without scaling or animating the point.
 - **Methods file disclosure:** opens a native `details` element containing the implementation filenames for that stage.
 - **Reduced motion:** produces the same presentation because the interface contains no nonessential motion.
+
+## Navigation key addition (2026-12-02)
+
+- **Layout guardrail:** one compact text row below the research-view tabs; no card, icon, or duplicated interactive control.
+- **Transition curve:** none. The key remains static while the active tab changes.
+- **Trigger:** always visible in the research workspace; each phrase explains the corresponding tab's analytical use. Reduced-motion behavior is identical.

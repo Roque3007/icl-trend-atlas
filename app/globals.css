@@ -42,6 +42,8 @@ a { color: inherit; }
 .workspace-tabs button:hover { color: var(--ink); }
 .workspace-tabs button.active { background: #e9edf0; color: var(--ink); border-bottom: 2px solid var(--teal); }
 .workspace-tabs button.active > span { border-color: var(--teal); color: var(--teal-deep); }
+.workspace-guide { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 0 0 10px; padding: 0 2px 9px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 14px; line-height: 1.35; }
+.workspace-guide strong { color: var(--ink); font-weight: 700; }
 .comparison-layout { display: grid; grid-template-columns: minmax(0,1.62fr) minmax(350px,.68fr); gap: 12px; align-items: stretch; }
 .trajectory-field.embedded-field { max-width: none; height: clamp(760px,82vh,900px); margin: 0; padding: clamp(20px,2.4vw,34px); opacity: 1; transform: none; overflow-y: auto; }
 .embedded-field .field-heading { grid-template-columns: 1fr; gap: 18px; }

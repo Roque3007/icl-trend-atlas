@@ -23,6 +23,8 @@ test("server-renders the ICL Atlas application shell", async () => {
   assert.match(html, /Trajectory overview/);
   assert.match(html, /Source evidence/);
   assert.match(html, /Screening pipeline/);
+  assert.match(html, /Research view guide/);
+  assert.match(html, /traces scores to papers and tables/);
   assert.match(html, /icl-master-extraction\.xlsx/);
   assert.match(html, /Trajectory shapes across experiments/);
   assert.match(html, /Filter trajectories/);

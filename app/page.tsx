@@ -1386,6 +1386,12 @@ export default function Home() {
           </button>
         </div>
 
+        <div className="workspace-guide" aria-label="Research view guide">
+          <span><strong>Trajectory overview</strong> compares shot-response patterns.</span>
+          <span><strong>Source evidence</strong> traces scores to papers and tables.</span>
+          <span><strong>Screening pipeline</strong> records how papers are selected.</span>
+        </div>
+
         {workspaceView === "comparison" ? (
           <section className="workspace-panel comparison-panel" id="comparison-panel" role="tabpanel" aria-labelledby="comparison-tab">
             <div className="comparison-layout">
